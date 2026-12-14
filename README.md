@@ -1,5 +1,3 @@
-# poland-career-start-index
-Analiza opłacalności startu kariery w polskich miastach (SQL + Power BI). 
 # Poland Career Start Index (2020–2025)
 
 An end-to-end data analytics project (**SQLite + Power BI**) evaluating the best Polish voivodeship capitals for starting a career. The project combines official macroeconomic and housing data (GUS) into a custom **0–100 composite index** comparing 16 major cities across 6 years (2020–2025).
